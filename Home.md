@@ -1,0 +1,2 @@
+# The bprimeKit maintenance twiki
+This is a wiki meant for the bprimeKit maintainers, containing information such as naming schemes and development notes that are not simple to maintain in a README.md file. 
